@@ -1,0 +1,15 @@
+{
+  "version": 5,
+  "configurePresets": [
+    {"name":"vs_release","generator":"Visual Studio 17 2022","architecture":"x64","binaryDir":"${sourceDir}/build","cacheVariables":{"CMAKE_CONFIGURATION_TYPES":"Release;RelWithDebInfo"}},
+    {"name":"asan","inherits":"vs_release","binaryDir":"${sourceDir}/build_asan","cacheVariables":{"PO_ASAN":"ON","PO_BUILD_UE4SS":"OFF"}}
+  ],
+  "buildPresets": [
+    {"name":"release","configurePreset":"vs_release","configuration":"Release"},
+    {"name":"asan","configurePreset":"asan","configuration":"RelWithDebInfo"}
+  ],
+  "testPresets": [
+    {"name":"release","configurePreset":"vs_release","configuration":"Release","output":{"outputOnFailure":true}},
+    {"name":"asan","configurePreset":"asan","configuration":"RelWithDebInfo","output":{"outputOnFailure":true}}
+  ]
+}

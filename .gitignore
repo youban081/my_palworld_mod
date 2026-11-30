@@ -1,0 +1,18 @@
+# Build and package outputs
+build/
+build_asan/
+dist/
+.vs/
+out/
+
+# Temporary transfer and test fixture directories
+.transfer_helpers_*/
+artifacts/*
+!artifacts/game_inventory.json
+!artifacts/microbenchmark.csv
+!artifacts/validation.json
+
+# Large debug symbols (UE4SS.pdb > 100 MB) and Python cache
+*.pdb
+__pycache__/
+*.pyc

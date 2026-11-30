@@ -1,0 +1,31 @@
+{
+  "game_directory": "D:\\steam\\steamapps\\common\\Palworld",
+  "sdk_headers": [],
+  "mods": [
+    "BPML_GenericFunctions",
+    "BPModLoaderMod",
+    "CheatManagerEnablerMod",
+    "ConsoleCommandsMod",
+    "ConsoleEnablerMod",
+    "Keybinds",
+    "LineTraceMod",
+    "ModIntegratedStorageCpp",
+    "SplitScreenMod",
+    "shared"
+  ],
+  "evidence": [
+    "[2026-11-30 01:05:41.4715278] UE4SS - v3.0.1 Beta #0 - Git SHA #ba2efd55",
+    "[2026-11-30 01:05:41.7637255] [PS] Found EngineVersion: 5.1",
+    "[2026-11-30 01:05:41.7672734] Using engine version: 5.1"
+  ],
+  "UE4SS.dll": {
+    "size": 19772928,
+    "sha256": "2d76eee05cd3de480539f1d96da7366bf8fe445ef6b85a5c9ddd38bd503e508e"
+  },
+  "MemberVariableLayout.ini": {
+    "size": 37857,
+    "sha256": "1f93bb4fec5d00f7a958e62b3e3ce101d25e41879bf308ff19252957c0cbdcb1"
+  },
+  "gameplay_functions_verified": [],
+  "limitations": "No runtime reflection dump. Log evidence does not verify Palworld gameplay function signatures."
+}
