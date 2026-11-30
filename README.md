@@ -59,3 +59,9 @@ UE4SS 소스 커밋: `ba2efd55c6f033df807ade1f100ab8debfe34f39`. 다운로드한
 설치 게임 로그에서 UE 5.1 및 UE4SS 버전을 확인했지만 Palworld 게임 클래스·함수의 리플렉션 덤프는 발견하지 못했습니다. 빠른 이동 이벤트, 거점 소속 판별, 인벤토리 변경 이벤트, 비동기 스트리밍 API의 정확한 시그니처를 확보한 뒤 개별 어댑터를 연결해야 합니다. [GAME_INTERNAL_ANALYSIS](docs/GAME_INTERNAL_ANALYSIS.md)에 필요한 정보를 정리했습니다.
 
 문서: [구현 결과](docs/COMPLETION_REPORT.md), [테스트](docs/TEST_REPORT.md), [제약](docs/KNOWN_ISSUES.md), [설정](docs/CONFIGURATION.md).
+
+## 라이선스 (Open Source)
+
+이 프로젝트(`palworld_optimizer`)는 **MIT License**를 따르는 완전한 오픈소스 소프트웨어입니다. 누구나 자유롭게 사용, 복제, 수정, 배포 및 상업적 이용을 할 수 있습니다. 자세한 전문은 [LICENSE](LICENSE) 파일을 참고하세요.
+
+`third_party/`에 포함된 UE4SS 소스 및 바이너리는 각 원저작자의 라이선스([third_party/ue4ss/ue4ss/LICENSE](third_party/ue4ss/ue4ss/LICENSE))를 따릅니다.
