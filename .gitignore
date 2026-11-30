@@ -1,7 +1,10 @@
-# Build and package outputs
+# Build and package outputs (keep release .zip archives)
 build/
 build_asan/
-dist/
+dist/*
+**/dist/*
+!dist/*.zip
+!**/dist/*.zip
 .vs/
 out/
 
